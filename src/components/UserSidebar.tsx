@@ -150,7 +150,7 @@ export function UserSidebar({ variant = "v1" }: UserSidebarProps) {
                                 <i className="icon icon-arrow-right-top" />
                             </span>
                         </a>
-                        <a href="/new update cv.pdf" target="_blank" rel="noopener noreferrer" className="action-down">
+                        <a href="/Hassan_Nadeem_CV.pdf" download target="_blank" rel="noopener noreferrer" className="action-down">
                             <i className="icon icon-download" />
                             <span className="text-body-3">Download CV</span>
                         </a>
