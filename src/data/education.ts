@@ -50,7 +50,7 @@ export const educationItems: TimelineItem[] = [
       "Completed intensive practical training in modern full-stack web development.",
     details: [
       "Completed an intensive bootcamp covering MERN stack fundamentals.",
-      "Built capstone projects to apply frontend, backend, and database concepts.",
+      "Built capstone projects including a Pakistan Location API and a book management system.",
     ],
     iconLabel: "SB",
   },

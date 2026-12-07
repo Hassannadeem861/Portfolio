@@ -13,10 +13,10 @@ export const works: Work[] = [
   {
     title: "ZEOTON – Gaming Accessories Store",
     description:
-      "E-commerce store for gaming gear across Pakistan with category browsing, wishlist, compare, order tracking, Cash on Delivery and WhatsApp support.",
+      "Gaming accessories e-commerce store for the Pakistani market with category and product browsing, cart, wishlist, product comparison, user login, order tracking and Cash on Delivery checkout.",
     year: "2025",
     role: "Full Stack Developer",
-    tags: ["Next.js", "E-commerce", "Cloudinary"],
+    tags: ["Next.js", "React JS", "Node JS"],
     image: "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1200&q=85",
     logo: "/assets/images/logo/logo-2.svg",
     url: "https://www.zeoton.online/",
@@ -24,13 +24,34 @@ export const works: Work[] = [
   {
     title: "Nadeem Marbles – Tile & Marble Fixing",
     description:
-      "Bilingual (English/Urdu) business site for a Karachi tile and marble contractor, with service pages and an interactive 3D floor preview for stones, patterns and tile sizes.",
+      "Bilingual (English and Urdu) website for a tile and marble installation company in Karachi, with service pages, a design ideas gallery, a blog, an interactive 3D floor preview and a room visualizer.",
     year: "2025",
-    role: "Full Stack Developer",
-    tags: ["Next.js", "i18n", "3D Preview"],
+    role: "Frontend Developer",
+    tags: ["Next.js", "React JS", "3D Preview"],
     image: "https://nadeem-marble.vercel.app/images/stock/hero-marble-lobby.webp",
     logo: "/assets/images/logo/logo-2.svg",
     url: "https://nadeem-marble.vercel.app/en",
+  },
+  {
+    title: "Oriel Storefront",
+    description:
+      "Responsive storefront for a design goods brand with shop and category pages, product pages with an interactive 3D viewer, wishlist, account area and policy pages.",
+    year: "2025",
+    role: "Frontend Developer",
+    tags: ["Next.js", "React JS", "3D Viewer"],
+    image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=85",
+    logo: "/assets/images/logo/logo-2.svg",
+    url: "https://oriel-storefront.vercel.app/",
+  },
+  {
+    title: "Mom App",
+    description:
+      "Cross-platform mobile application supporting mothers with daily tools, reminders and community features, built with a clean and user-friendly interface.",
+    year: "2025",
+    role: "Mobile Developer",
+    tags: ["React Native", "Node JS", "Mobile"],
+    image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1200&q=85",
+    logo: "/assets/images/logo/logo-2.svg",
   },
   {
     title: "Full-Stack Web Applications",
